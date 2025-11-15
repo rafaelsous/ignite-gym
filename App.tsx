@@ -5,7 +5,8 @@ import {
   Roboto_700Bold,
 } from "@expo-google-fonts/roboto";
 import { StatusBar } from "expo-status-bar";
-import { GluestackUIProvider, Text } from "@gluestack-ui/themed";
+import { Center, GluestackUIProvider, Text } from "@gluestack-ui/themed";
+import { config } from "./config/gluestack-ui.config";
 
 export default function App() {
   const [fontsLoaded] = useFonts({
@@ -14,24 +15,15 @@ export default function App() {
   });
 
   return (
-    <GluestackUIProvider>
-      <View
-        style={{
-          flex: 1,
-          alignItems: "center",
-          justifyContent: "center",
-          backgroundColor: "#202024",
-        }}
-      >
-        <StatusBar style="light" backgroundColor="transparent" translucent />
-        {fontsLoaded ? (
-          <Text color="white" fontSize={32} fontFamily="Roboto_700Bold">
-            Home
-          </Text>
-        ) : (
-          <View />
-        )}
-      </View>
+    <GluestackUIProvider config={config}>
+      <StatusBar style="light" backgroundColor="transparent" translucent />
+      {fontsLoaded ? (
+        <Center flex={1} bg="$gray700">
+          <Text>Home</Text>
+        </Center>
+      ) : (
+        <View />
+      )}
     </GluestackUIProvider>
   );
 }
