@@ -4,6 +4,7 @@ import {
   Roboto_400Regular,
   Roboto_700Bold,
 } from "@expo-google-fonts/roboto";
+import { StatusBar } from "expo-status-bar";
 
 export default function App() {
   const [fontsLoaded] = useFonts({
@@ -17,8 +18,10 @@ export default function App() {
         flex: 1,
         alignItems: "center",
         justifyContent: "center",
+        backgroundColor: "#202024",
       }}
     >
+      <StatusBar style="light" backgroundColor="transparent" translucent />
       {fontsLoaded ? <Text>Home</Text> : <View />}
     </View>
   );
