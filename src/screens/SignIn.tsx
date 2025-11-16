@@ -1,7 +1,8 @@
-import { Center, Image, Text, VStack } from "@gluestack-ui/themed";
+import { Center, Heading, Image, Text, VStack } from "@gluestack-ui/themed";
 
 import Logo from "@assets/logo.svg";
 import BackgroundImg from "@assets/background.png";
+import { Input } from "@components/Input";
 
 export function SignIn() {
   return (
@@ -15,13 +16,22 @@ export function SignIn() {
         alt="Pessoas treinando"
       />
 
-      <Center my="$24">
-        <Logo />
+      <VStack flex={1} px="$10" pb="$16">
+        <Center my="$24" mt="$32">
+          <Logo />
 
-        <Text fontSize="$sm" color="$gray100">
-          Treine sua mente e o seu corpo
-        </Text>
-      </Center>
+          <Text fontSize="$sm" color="$gray100">
+            Treine sua mente e o seu corpo
+          </Text>
+        </Center>
+
+        <Center gap="$4">
+          <Heading color="$gray100">Acesse sua conta</Heading>
+
+          <Input placeholder="E-mail" />
+          <Input placeholder="Senha" />
+        </Center>
+      </VStack>
     </VStack>
   );
 }
