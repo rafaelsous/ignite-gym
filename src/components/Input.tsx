@@ -11,6 +11,10 @@ export function Input({ ...rest }: Props) {
       borderWidth="$0"
       borderRadius="$md"
       bg="$gray700"
+      $focus={{
+        borderWidth: "$1",
+        borderColor: "$green700",
+      }}
     >
       <InputField
         fontFamily="$body"
