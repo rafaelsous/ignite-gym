@@ -39,6 +39,14 @@ export function SignIn() {
 
           <Button title="Acessar" />
         </Center>
+
+        <Center flex={1} justifyContent="flex-end" gap="$3" mb="$4">
+          <Text fontFamily="$body" fontSize="$md" color="$gray100">
+            Ainda não tem acesso?
+          </Text>
+
+          <Button title="Criar conta" variant="outline" />
+        </Center>
       </VStack>
     </VStack>
   );
