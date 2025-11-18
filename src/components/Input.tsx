@@ -8,7 +8,8 @@ export function Input({ ...rest }: Props) {
     <GluestackInput
       h="$14"
       px="$4"
-      borderWidth="$0"
+      borderWidth="$1"
+      borderColor="$gray700"
       borderRadius="$md"
       bg="$gray700"
       $focus={{
